@@ -7,7 +7,7 @@ ESPectre is a motion detection system based on Wi-Fi Channel State Information (
 This guide uses:
 
 - Olimex ESP32-POE / ESP32-POE-ISO
-- ESPectre `3.2.1` (ESPHome firmware)
+- ESPectre `3.2.2` (ESPHome firmware)
 - Home Assistant running on a Raspberry Pi
 - ESPHome integration in Home Assistant
 
@@ -37,9 +37,9 @@ If you prefer to flash the board manually, download the ESPHome factory image fo
 
 <https://github.com/francescopace/espectre/releases/latest>
 
-For ESPectre 3.2.1, the file is:
+For ESPectre 3.2.2, the file is:
 
-<https://github.com/francescopace/espectre/releases/download/3.2.1/espectre-esphome-3.2.1-esp32.bin>
+<https://github.com/francescopace/espectre/releases/download/3.2.2/espectre-esphome-3.2.2-esp32.bin>
 
 ## 3. Flash the Olimex ESP32 board
 
@@ -65,7 +65,7 @@ This is important. The ESPectre `.bin` file used here is a factory image and mus
 Click **Choose File** and select the ESPectre binary, for example:
 
 ```text
-espectre-esphome-3.2.1-esp32.bin
+espectre-esphome-3.2.2-esp32.bin
 ```
 
 Leave the other flash settings at their default values unless you have a specific reason to change them.
