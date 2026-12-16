@@ -33,6 +33,8 @@ If you have an **ESP32-POE**, unplug the Ethernet cable before connecting the bo
 
 Open the [ESPectre web installer](https://espectre.dev/tools/flash/) in desktop Chrome or Edge. Select **Connect USB device**, choose the **ESPHome** firmware, and follow the prompts to install it and set up Wi-Fi. Once the board joins your network, go to [step 5 to add it to Home Assistant](#5-add-espectre-to-home-assistant).
 
+If the installer reports **The image layout cannot be updated safely without an erase**, return to the connected device screen, enable **Erase device data**, and retry the ESPHome installation. This clears your saved Wi-Fi settings and other device data. Enter your Wi-Fi credentials again when the installer prompts you.
+
 If you prefer to flash the board manually, download the ESPHome factory image for the original ESP32 from the latest release and follow steps 3 and 4:
 
 <https://github.com/francescopace/espectre/releases/latest>
@@ -158,6 +160,12 @@ For the first test:
 ![ESPectre device page in Home Assistant showing motion detection and movement score](5.jpg)
 
 The best threshold depends on the room, router position, board position, and how sensitive you want the detection to be.
+
+## Tested on ESP32-POE-ISO
+
+- **Manual installation.** Flashed the ESPectre 3.2.2 factory image at `0x0000`, joined 2.4 GHz Wi-Fi through **ESPectre Fallback**, and added the device manually in Home Assistant. Verified **Motion Detected** events and live **Movement Score** updates.
+- **Browser installer.** Reinstalled ESPectre 3.2.2 with **Erase device data** enabled after the image-layout error. Configured Wi-Fi in the installer and verified that the board rejoined the network and exposed **Motion Detected** and **Movement Score** over the ESPHome API.
+- **Custom YAML.** The example compiled with ESPHome 2026.11.0. Hardware testing of the custom build and testing on the non-isolated ESP32-POE are still pending.
 
 ## Notes
 
